@@ -1,4 +1,4 @@
-**Date/Location:** 04-04-2024, Dhaka
+**Date/Location:** 04-04-2024, Discord
 
 **Attendees:** Sara (SR), Tahmina (TN), Seeyum (SM), Redwan (RN)
 
