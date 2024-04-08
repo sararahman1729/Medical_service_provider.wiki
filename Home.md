@@ -1,1 +1,1 @@
-Welcome to the Medical_service_provider wiki!
+Welcome to the Medical_service_provider Chatbot wiki!
