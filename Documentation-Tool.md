@@ -6,6 +6,9 @@
 
 # Installation process
 
+# USing Sphinx
+[How to use sphinx for documentation](https://youtu.be/MeaDUypDAoI?si=OugzSsflEIdcuRTf)
+
 # Source Code Documentation Example
 
 ## Source code
