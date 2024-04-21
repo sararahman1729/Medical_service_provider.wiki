@@ -8,6 +8,8 @@ Here is a short idea about the Sphinx Documentation tool (Link Given):
 
 # Installation process
 
+Follow the steps shown below in the website, which will give a idea to install the Sphinx for windows
+
 [Sphinx for windows ](https://www.sphinx-doc.org/en/master/usage/installation.html#windows)
 
 # Using Sphinx
