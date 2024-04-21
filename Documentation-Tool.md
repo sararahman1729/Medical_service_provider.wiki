@@ -1,5 +1,7 @@
 # Introduction to sphinx
 
+Here is a short idea about the Sphinx Documentation tool (Link Given):
+
 [Intro to sphinx](https://youtu.be/nZttMg_n_s0?si=3jWYW33hDoyBN-lL)
 
 [Intro to sphinx (VSCode)](https://youtu.be/BWIrhgCAae0?si=s2uOQMYLxBleT93J)
@@ -10,7 +12,11 @@
 
 # Using Sphinx
 
+Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Sphnix” documentation tool (Link Given):
+
 [How to use sphinx for documentation](https://youtu.be/MeaDUypDAoI?si=OugzSsflEIdcuRTf)
+
+[NB: Not a perfect one but will give a guide]
 
 # Source Code Documentation Example
 
