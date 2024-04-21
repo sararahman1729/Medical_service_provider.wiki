@@ -6,7 +6,10 @@
 
 # Installation process
 
-# USing Sphinx
+[Sphinx for windows ](https://www.sphinx-doc.org/en/master/usage/installation.html#windows)
+
+# Using Sphinx
+
 [How to use sphinx for documentation](https://youtu.be/MeaDUypDAoI?si=OugzSsflEIdcuRTf)
 
 # Source Code Documentation Example
