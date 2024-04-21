@@ -11,11 +11,17 @@
 2. Chatbot for predicting diseases using datasets
 3. Programming language : Python
 4. Framework: Django
+5. Choose Coding Standards
+6. Documentation Tools: Sphinx
 
 # Actions:
 1. Research about medical health service provider using ML
 2. Create a Github Repository
-3. Possible features for the health service provider
+3. Possible features for the health service provider1. 
+4. Wisely choose Coding Standards
+5. Select Documentation tools
 
 <img width="473" alt="meeting-actions" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/c469c3bf-8149-42fc-866b-db31a8ccf37c">
+
+
 
