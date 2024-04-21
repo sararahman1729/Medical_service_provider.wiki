@@ -10,6 +10,7 @@ Decisions Needed
 ================
 * Decision about the programming language that the team will use in the project.
 * Decision about the frameworks (for implementation purposes) that the team will use in the project.
+* Decision about Coding Standards and documentation Tools
 
 General Items
 =============
@@ -19,5 +20,7 @@ General Items
 * Allocate team members to study about the ML based medical services
 * Allocate team members to come up with possible features.
 * Need to study some of the languages and the frameworks so that a suitable language or framework can be chosen for the project.
+* Need to come up with Coding Standards
+* Need to decide which documentation tools to use and how to use.
 
 
