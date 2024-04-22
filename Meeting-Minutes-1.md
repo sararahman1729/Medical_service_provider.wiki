@@ -22,7 +22,7 @@
 5. Select Documentation tools
 
 
-<img width="419" alt="m2" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/1e85144f-d1fa-4fa8-9ff8-6420b569fcf6">
 
+<img width="473" alt="meeting_1 actions" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/fb7a9b95-5d9a-4f1f-8f56-5a96c9304fd7">
 
 
