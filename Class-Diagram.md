@@ -1,1 +1,1 @@
-![cls_diagram](https://github.com/sararahman1729/Medical_service_provider/assets/106180978/7460606f-478c-48f0-b95a-8c7f4d47e7ec)
+![Updated-cls-diagram](https://github.com/sararahman1729/Medical_service_provider/assets/106180978/0441536d-2e8c-4b3e-81c1-8c61b5b8c572)
