@@ -21,7 +21,8 @@
 4. Wisely choose Coding Standards
 5. Select Documentation tools
 
-<img width="473" alt="meeting-actions" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/c469c3bf-8149-42fc-866b-db31a8ccf37c">
+
+<img width="419" alt="m2" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/1e85144f-d1fa-4fa8-9ff8-6420b569fcf6">
 
 
 
