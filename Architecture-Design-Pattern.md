@@ -1,0 +1,1 @@
+The Architecture design pattern we're going to use for our project is given below
