@@ -1,4 +1,4 @@
-**Date/Location:** 09/05/2024, Discord
+**Date/Location:** 29/04/2024, Discord
 
 **Attendees:** Sara (SR), Tahmina (TN), Seeyum (SM), Redwan (RN)
 
