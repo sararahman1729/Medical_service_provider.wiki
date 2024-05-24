@@ -32,8 +32,9 @@ _**Follow the steps showed in the YouTube Video below to have an idea about how 
 
 [NB: Not a perfect one but will give a guide]
 
-# Source Code Documentation Example
-
-## Source code
+# Documentation Example
 
 ## Html code documentation
+<img width="902" alt="doc1" src="https://github.com/sararahman1729/Medical_service_provider/assets/106180978/fc504728-ec3a-45e8-9120-4da68b949230">
+
+
