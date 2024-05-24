@@ -1,4 +1,4 @@
-``# unittest — Unit testing framework
+# unittest — Unit testing framework
 [Python Unit test module](https://docs.python.org/3/library/unittest.html)
 
 # Overview
@@ -38,8 +38,7 @@ class TestStringMethods(unittest.TestCase):
         with self.assertRaises(TypeError):
             s.split(2)
 if __name__ == '__main__':
-    unittest.main()
-`
+    unittest.main()`
 
 # Usage
 * Import unittest
@@ -48,8 +47,7 @@ if __name__ == '__main__':
 
 ## Testing these methods:
 
-`
-def add(x, y):
+`def add(x, y):
     return x + y
 
 
@@ -64,10 +62,9 @@ def multiply(x, y):
 def divide(x, y):
     if y == 0:
         raise ValueError('Can not divide by zero!')
-    return x / y 
-`
+    return x / y`
 
-# Test Class
+##Test Class
 `import unittest
 import calc
 class TestCalc(unittest.TestCase):
@@ -88,12 +85,10 @@ class TestCalc(unittest.TestCase):
         self.assertEqual(calc.divide(50, 10), 5)
         self.assertEqual(calc.divide(28, 4), 7)
 if __name__ == '__main__':
-    unittest.main()
-`
+    unittest.main()`
 
 ## Unit Test (test_medical_bot.py)
-`
-import unittest
+`import unittest
 from medical_bot import assess_symptoms
 
 class TestMedicalBot(unittest.TestCase):
@@ -122,5 +117,4 @@ class TestMedicalBot(unittest.TestCase):
         self.assertIsNone(assess_symptoms("unknown symptom")[0])
         self.assertIsNone(assess_symptoms("")[0])
 if __name__ == '__main__':
-    unittest.main()
-`
+    unittest.main()`
