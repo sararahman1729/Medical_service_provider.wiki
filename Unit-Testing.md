@@ -16,13 +16,12 @@ A test suite is a collection of test cases, test suites, or both. It is used to 
 # Test runner
 A test runner is a component which orchestrates the execution of tests and provides the outcome to the user. The runner may use a graphical interface, a textual interface, or return a special value to indicate the results of executing the tests.
 
-# Basic Example
+## Basic Example
 The unittest module provides a rich set of tools for constructing and running tests. This section demonstrates that a small subset of the tools suffices to meet the needs of most users.
 
 Here is a short script to test three-string methods:
 
 `import unittest
-
 class TestStringMethods(unittest.TestCase):
 
     def test_upper(self):
@@ -47,7 +46,7 @@ if __name__ == '__main__':
 * Test name must start with test_
 * From terminal run command: python file_name.py
 
-# Testing these methods:
+## Testing these methods:
 
 `
 def add(x, y):
@@ -92,8 +91,8 @@ if __name__ == '__main__':
     unittest.main()
 `
 
-# Unit Test (test_medical_bot.py)
-`# test_medical_bot.py
+## Unit Test (test_medical_bot.py)
+`
 import unittest
 from medical_bot import assess_symptoms
 
