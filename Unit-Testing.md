@@ -1,4 +1,4 @@
-# unittest — Unit testing framework
+``# unittest — Unit testing framework
 [Python Unit test module](https://docs.python.org/3/library/unittest.html)
 
 # Overview
@@ -38,10 +38,9 @@ class TestStringMethods(unittest.TestCase):
         # check that s.split fails when the separator is not a string
         with self.assertRaises(TypeError):
             s.split(2)
-
-
 if __name__ == '__main__':
-    unittest.main()`
+    unittest.main()
+`
 
 # Usage
 * Import unittest
@@ -50,7 +49,8 @@ if __name__ == '__main__':
 
 # Testing these methods:
 
-`def add(x, y):
+`
+def add(x, y):
     return x + y
 
 
@@ -65,7 +65,8 @@ def multiply(x, y):
 def divide(x, y):
     if y == 0:
         raise ValueError('Can not divide by zero!')
-    return x / y `
+    return x / y 
+`
 
 # Test Class
 `import unittest
@@ -121,7 +122,6 @@ class TestMedicalBot(unittest.TestCase):
     def test_assess_symptoms_no_match(self):
         self.assertIsNone(assess_symptoms("unknown symptom")[0])
         self.assertIsNone(assess_symptoms("")[0])
-
 if __name__ == '__main__':
     unittest.main()
 `
